@@ -24,16 +24,6 @@ Import a Magic: The Gathering collection CSV, enrich card data via **Scryfall**,
 
 ## Screenshots
 
-- Dashboard: `docs/dashboard.png`
-- Import + errors: `docs/import.png`
-
-*(Add these later — the app works fine without them.)*
-
-## Tech stack
-
-- **Frontend**: React + TypeScript + Vite (+ Recharts)
-- **Backend**: Python + FastAPI + httpx
-- **Caching**: SQLite (local file; ignored by git)
 
 ## Project structure
 
