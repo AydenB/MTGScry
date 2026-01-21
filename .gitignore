@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+
+# Backend
+backend/.venv/
+backend/__pycache__/
+backend/*.sqlite
+backend/*.sqlite-shm
+backend/*.sqlite-wal
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/

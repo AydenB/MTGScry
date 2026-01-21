@@ -1,0 +1,2 @@
+"""MTG Collector backend package."""
+
