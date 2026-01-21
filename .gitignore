@@ -4,6 +4,10 @@
 # Backend
 backend/.venv/
 backend/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
 backend/*.sqlite
 backend/*.sqlite-shm
 backend/*.sqlite-wal
