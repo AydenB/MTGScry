@@ -141,12 +141,6 @@ PRs welcome. A good workflow:
 - Keep changes focused and documented
 - Open a PR with a short summary + test plan
 
-## License
-
-To open-source this on GitHub, add a `LICENSE` file (common choices: MIT, Apache-2.0, GPL-3.0) and update this section.
-
-Suggested default: **MIT**.
-
 ## Disclaimer
 
 Magic: The Gathering is © Wizards of the Coast. This project is unofficial fan software and is not affiliated with Wizards of the Coast.
